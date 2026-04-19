@@ -1,0 +1,5 @@
+path: /home/user/cup_detection_ws/datasets/cup_yolo
+train: images/train
+val: images/val
+names:
+  0: cup
